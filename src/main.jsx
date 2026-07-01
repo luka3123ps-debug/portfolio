@@ -324,7 +324,7 @@ function EditingWork() {
           </div>
           <h3>剪辑作品展示</h3>
           <p>
-            这里展示我的视频剪辑作品，用于呈现素材整理、画面节奏、信息编排和视觉叙事能力。视频已压缩为网页版本，便于在手机和电脑端直接播放。
+            这里展示我的视频剪辑作品，用于呈现素材整理、画面节奏、信息编排和视觉叙事能力。
           </p>
           <dl>
             <div>
@@ -343,7 +343,7 @@ function EditingWork() {
           <span>Visual Analysis</span>
           <h3>消费者旅程地图</h3>
           <p>
-            这张图适合放入作品集：它清楚展示了用户行为、接触点、情感曲线与痛点挑战，并进一步从市场部视角拆解服务蓝图设计，能体现商业分析、信息结构化和图文可视化能力。
+            这是一份围绕校园消费场景展开的用户旅程地图，梳理了触发、探索、下单、履约、使用体验与复购等关键阶段，并结合接触点、情感曲线和痛点挑战，进一步拆解服务优化方向与市场部执行思路。
           </p>
         </div>
         <a
@@ -367,6 +367,18 @@ function ContactFinale() {
       <div className="finale-content">
         <p>Let’s connect</p>
         <h2>期待把清晰表达、数据意识与 AI 效率带到下一段实习或项目里。</h2>
+        <div className="finale-contact" aria-label="联系方式">
+          {contacts.map((item) => {
+            const Icon = item.icon;
+            return (
+              <a href={item.href} key={item.label}>
+                <Icon size={18} strokeWidth={1.8} />
+                <span>{item.label}</span>
+                <strong>{item.value}</strong>
+              </a>
+            );
+          })}
+        </div>
       </div>
       <footer>
         <span>冯培善 · Portfolio 2026</span>
