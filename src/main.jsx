@@ -10,6 +10,7 @@ import {
   Mail,
   MessageCircle,
   Phone,
+  Play,
   Sparkles,
   Table2,
 } from 'lucide-react';
@@ -306,24 +307,33 @@ function EditingWork() {
       </div>
       <div className="works-layout">
         <div className="video-frame">
-          <img src="/assets/portfolio-concept.png" alt="个人作品集网站视觉概念图" />
+          <video
+            controls
+            playsInline
+            preload="metadata"
+            poster="/assets/portfolio-concept.png"
+            aria-label="剪辑作品视频"
+          >
+            <source src="/assets/editing-work-web.mp4" type="video/mp4" />
+            你的浏览器暂不支持视频播放。
+          </video>
         </div>
         <aside className="work-note">
           <div className="play-mark" aria-hidden="true">
-            <FileText size={28} strokeWidth={1.6} />
+            <Play size={28} strokeWidth={1.6} />
           </div>
-          <h3>作品集视觉概念</h3>
+          <h3>剪辑作品展示</h3>
           <p>
-            这里展示网站早期视觉概念稿，用于呈现我对个人定位、页面信息层级和视觉风格的整理能力。剪辑作品后续可以上传到视频平台后再以外链形式接入，避免大文件影响网站加载。
+            这里展示我的视频剪辑作品，用于呈现素材整理、画面节奏、信息编排和视觉叙事能力。视频已压缩为网页版本，便于在手机和电脑端直接播放。
           </p>
           <dl>
             <div>
               <dt>类型</dt>
-              <dd>网站视觉概念</dd>
+              <dd>视频剪辑作品</dd>
             </div>
             <div>
               <dt>能力</dt>
-              <dd>信息结构 / 视觉表达 / 作品集呈现</dd>
+              <dd>素材整理 / 节奏控制 / 视觉叙事</dd>
             </div>
           </dl>
         </aside>
